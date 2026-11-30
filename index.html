@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arjun Sharma — Aspiring Software Engineer & Creative Developer</title>
+<meta name="description" content="Portfolio of Arjun Sharma, a B.Tech CSE/IT student and aspiring software engineer building web projects with HTML, CSS, JavaScript, React and TypeScript.">
+<meta name="theme-color" content="#111318">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Arjun Sharma — Aspiring Software Engineer & Creative Developer">
+<meta property="og:description" content="B.Tech CSE/IT student building interactive web projects. Explore CyberShield, Air-WhiteBoard, ProfileForge, QR Studio, AuraWave and more.">
+<meta property="og:image" content="assets/images/og.svg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/world.css">
+</head>
+<body class="is-loading">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Loader -->
+<div class="loader" id="loader" role="status" aria-live="polite">
+  <div class="loader__inner">
+    <svg class="loader__mark" viewBox="0 0 200 100" aria-hidden="true">
+      <defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#FF6B00"/><stop offset="1" stop-color="#FF9E44"/></linearGradient></defs>
+      <text x="100" y="74" text-anchor="middle" class="loader__text">AS</text>
+    </svg>
+    <div class="loader__bar"><span id="loaderBar"></span></div>
+    <div class="loader__meta"><span>Loading experience</span><span id="loaderPct">0%</span></div>
+  </div>
+</div>
+
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- Navigation -->
+<header class="nav" id="nav">
+  <a class="nav__logo" href="#home" aria-label="Arjun Sharma — home">AS<i>.</i></a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#home" class="active" data-spy>Home</a>
+    <a href="#about" data-spy>About</a>
+    <a href="#projects" data-spy>Projects</a>
+    <a href="#skills" data-spy>Skills</a>
+    <a href="#education" data-spy>Education</a>
+    <a href="#contact" data-spy>Contact</a>
+  </nav>
+  <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
+</header>
+
+<div class="mobile" id="mobileMenu" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <a href="#home"><small>01</small>Home</a>
+    <a href="#about"><small>02</small>About</a>
+    <a href="#projects"><small>03</small>Projects</a>
+    <a href="#skills"><small>04</small>Skills</a>
+    <a href="#education"><small>05</small>Education</a>
+    <a href="#contact"><small>06</small>Contact</a>
+  </nav>
+</div>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div class="hero__glow" aria-hidden="true"></div>
+
+  <div class="hero__scene" aria-hidden="true" id="scene">
+    <div class="cube"><i class="f f1">{ }</i><i class="f f2">&lt;/&gt;</i><i class="f f3">C++</i><i class="f f4">JS</i><i class="f f5">TS</i><i class="f f6">DSA</i></div>
+    <div class="ring r1"></div><div class="ring r2"></div>
+  </div>
+
+  <div class="hero__content">
+    <p class="chip reveal"><span class="dot"></span> B.Tech CSE/IT · 2025 – 2029</p>
+    <h1 class="hero__title" aria-label="Arjun Sharma">
+      <span class="line"><span class="split" data-split>ARJUN</span></span>
+      <span class="line"><span class="split outline" data-split>SHARMA</span></span>
+    </h1>
+    <p class="hero__role reveal">B.Tech IT Student <b>|</b> Aspiring Software Engineer</p>
+    <p class="hero__headline reveal">I turn curiosity about <em class="swap" id="swap">software engineering</em> into interfaces people actually enjoy using.</p>
+    <div class="hero__cta reveal">
+      <a href="#projects" class="btn btn--primary magnetic"><span>Explore My Work</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="#contact" class="btn btn--ghost magnetic"><span>Contact Me</span></a>
+    </div>
+    <ul class="socials socials--hero reveal" data-socials></ul>
+  </div>
+
+  <a class="scroll-cue" href="#about" aria-label="Scroll to About"><span></span>Scroll</a>
+</section>
+
+<!-- Marquee -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>C</span><span>C++</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Vite</span><span>Tailwind CSS</span><span>DSA</span><span>OOP</span><span>Git</span>
+    <span>C</span><span>C++</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Vite</span><span>Tailwind CSS</span><span>DSA</span><span>OOP</span><span>Git</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span>01</span> About</div>
+    <h2 class="h2 reveal">Learning by <em>building</em>, one project at a time.</h2>
+
+    <div class="about__grid">
+      <div class="about__text reveal">
+        <p class="lead">I'm Arjun, a motivated B.Tech CSE/IT student from Rajasthan who is passionate about software development, problem-solving and modern web technologies.</p>
+        <p>I work comfortably in C, C++, HTML, CSS and JavaScript, and I'm building practical projects while strengthening my computer-science fundamentals and DSA skills. My projects range from a gesture-controlled whiteboard that tracks hand movement through a webcam to a glassmorphism QR generator and a GitHub README builder.</p>
+        <p>I'm actively improving my DSA and practical full-stack development skills, and I'm interested in software engineering, modern web technologies and open-source contributions. I'm eager to contribute to real-world software engineering challenges.</p>
+        <div class="tags">
+          <span>Problem solving</span><span>Modern web</span><span>DSA</span><span>Open source</span><span>Teamwork</span><span>Communication</span>
+        </div>
+      </div>
+
+      <aside class="about__card glass tilt reveal" aria-label="Quick facts">
+        <div class="monogram" aria-hidden="true">AS</div>
+        <dl>
+          <div><dt>Studying</dt><dd>B.Tech (CSE / IT)</dd></div>
+          <div><dt>College</dt><dd>M.L.V. Textile &amp; Engineering College, Bhilwara</dd></div>
+          <div><dt>Based in</dt><dd>Chittorgarh, Rajasthan</dd></div>
+          <div><dt>Languages</dt><dd>Hindi (Native) · English (Professional)</dd></div>
+        </dl>
+      </aside>
+    </div>
+
+    <div class="journey">
+      <h3 class="h3 reveal">Development journey</h3>
+      <ol class="steps">
+        <li class="reveal"><b>Foundations</b><p>Core CS: Data Structures &amp; Algorithms, Object-Oriented Programming, Software Engineering, Digital Logic, Linear Programming and Technical Communication.</p></li>
+        <li class="reveal"><b>Web projects</b><p>Hands-on builds with HTML, CSS and JavaScript: tools, generators, a design vault and a security-awareness site.</p></li>
+        <li class="reveal"><b>Modern stack</b><p>Stepping up to React, TypeScript, Vite and Tailwind CSS with AuraWave.</p></li>
+        <li class="reveal"><b>Next</b><p>Deeper DSA, full-stack development and open-source contributions.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section projects" id="projects">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span>02</span> Projects</div>
+    <h2 class="h2 reveal">Selected <em>work</em></h2>
+    <p class="sub reveal">Click any project for the full view. Live demos and repositories open in a new tab.</p>
+    <div class="pgrid" id="pgrid"></div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section skills" id="skills">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span>03</span> Skills</div>
+    <h2 class="h2 reveal">Tools I <em>work with</em></h2>
+    <div class="sgrid" id="sgrid"></div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="section education" id="education">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span>04</span> Education</div>
+    <h2 class="h2 reveal">The <em>path</em> so far</h2>
+    <ol class="timeline">
+      <li class="reveal">
+        <time>2025 – 2029 (Expected)</time>
+        <h3>B.Tech (CSE / IT)</h3>
+        <p>M.L.V. Textile &amp; Engineering College, Bhilwara</p>
+        <small>Coursework: Data Structures &amp; Algorithms · Object-Oriented Programming · Software Engineering · Digital Logic · Linear Programming · Technical Communication</small>
+      </li>
+      <li class="reveal">
+        <time>2025</time>
+        <h3>Class XII — CBSE</h3>
+        <p>Swami Vivekanand Govt. Model School, Bap Phalodi</p>
+      </li>
+      <li class="reveal">
+        <time>2023</time>
+        <h3>Class X — CBSE</h3>
+        <p>Swami Vivekanand Govt. Model School, Bap Phalodi</p>
+      </li>
+    </ol>
+
+    <div class="eyebrow reveal" style="margin-top:clamp(56px,9vw,110px)"><span>05</span> Achievements &amp; Certifications</div>
+    <div class="certs">
+      <article class="cert glass tilt reveal">
+        <div class="cert__rank">#7</div>
+        <h3>National-level IT Quiz</h3>
+        <p>Rank 7</p>
+      </article>
+      <article class="cert glass tilt reveal">
+        <div class="cert__rank">2023</div>
+        <h3>Rural IT Quiz</h3>
+        <p>Participation Certificate</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 3D WORLD LAUNCH -->
+<section class="section w3d-launch" id="world">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span>3D</span> Digital Universe</div>
+    <h2 class="h2 reveal">Explore my <em>world</em></h2>
+    <div class="w3d-launch__box reveal">
+      <p class="lead">An optional, explorable 3D world of five floating islands: profile, projects, skills, achievements and contact. Walk, jump or fly between them and open each place to see my real work.</p>
+      <div class="w3d-launch__islands" aria-label="Islands in the world"><span>Profile</span><span>Projects</span><span>Skills</span><span>Achievements</span><span>Contact</span></div>
+      <button type="button" class="btn btn--primary btn--lg magnetic" data-world-open aria-haspopup="dialog"><span>Enter the 3D World</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="note">Needs WebGL and an internet connection to load the 3D engine. The rest of the portfolio works without it.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL -->
+<section class="section social" id="social">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span>06</span> Connect</div>
+    <h2 class="h2 reveal">Find me <em>online</em></h2>
+    <div class="social__grid" id="socialGrid"></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <div class="eyebrow reveal"><span>07</span> Contact</div>
+    <h2 class="h2 contact__title reveal">Let's build<br><em>something</em> together.</h2>
+    <div class="contact__grid">
+      <div class="reveal">
+        <p class="lead">I'm always happy to talk about software engineering, web projects and open-source. The fastest way to reach me is email.</p>
+        <a class="btn btn--primary btn--lg magnetic" href="mailto:sharmaarjun4955@gmail.com"><span>sharmaarjun4955@gmail.com</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <p style="margin-top:16px"><a class="btn btn--ghost magnetic" href="assets/resume.pdf" target="_blank" rel="noopener" download><span>Download Resume (PDF)</span></a></p>
+        <p class="note">This portfolio has no backend, so there is no contact form. The button above opens your own email app.</p>
+      </div>
+      <div class="glass contact__card reveal">
+        <h3>Elsewhere</h3>
+        <ul class="socials" data-socials></ul>
+        <p class="loc"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Chittorgarh, Rajasthan, India</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <div>
+      <strong>Arjun Sharma</strong>
+      <p>Thanks for visiting. Building, learning and shipping, one project at a time.</p>
+    </div>
+    <ul class="socials socials--sm" data-socials></ul>
+    <div class="footer__r">
+      <small>© <span id="year"></span> Arjun Sharma. All rights reserved.</small>
+      <button class="totop magnetic" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+    </div>
+  </div>
+</footer>
+
+<!-- Project dialog -->
+<dialog class="modal" id="modal" aria-labelledby="mTitle">
+  <div class="modal__box glass">
+    <button class="modal__close" id="mClose" aria-label="Close project details">&times;</button>
+    <div class="modal__art" id="mArt"></div>
+    <div class="modal__body">
+      <small id="mIdx"></small>
+      <h3 id="mTitle"></h3>
+      <p id="mDesc"></p>
+      <h4>Highlights</h4>
+      <ul id="mList"></ul>
+      <h4>Tech stack</h4>
+      <div class="tags" id="mTech"></div>
+      <div class="modal__cta" id="mCta"></div>
+    </div>
+  </div>
+</dialog>
+
+<script src="js/script.js"></script>
+<script src="js/world.js" defer></script>
+</body>
+</html>
