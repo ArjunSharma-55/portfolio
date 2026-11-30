@@ -1,53 +1,70 @@
-# Arjun Sharma — Portfolio
+# 🌐 3D Interactive Portfolio — Arjun Sharma
 
-A premium, interactive developer portfolio built with plain HTML5, CSS3 and vanilla JavaScript. No frameworks, no npm, no backend — just open `index.html`.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF6B00&center=true&vCenter=true&width=600&lines=Welcome+to+My+Digital+World;Explore+My+Projects;Code.+Create.+Innovate.+Repeat." alt="Typing SVG" />
+</p>
 
-## Structure
+<p align="center">
+  A futuristic, immersive 3D portfolio showcasing my projects, skills, creativity, and journey as a developer.
+</p>
 
-```
-portfolio/
-├── index.html
-├── css/style.css
-├── js/script.js
-├── assets/
-│   ├── images/og.svg
-│   ├── icons/favicon.svg
-│   └── resume.pdf
-└── README.md
-```
+<p align="center">
+  <a href="https://arjunsharma-55.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/🚀%20LIVE%20DEMO-FF6B00?style=for-the-badge&logoColor=white" alt="Live Demo"/>
+  </a>
+  <a href="https://github.com/ArjunSharma-55/portfolio">
+    <img src="https://img.shields.io/badge/GitHub-Repository-111318?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+</p>
 
-## Run locally
+---
 
-Double-click `index.html`, or serve the folder with any static server (for example `python3 -m http.server`).
+## ✨ About the Project
 
-## Deploy to GitHub Pages
+This portfolio transforms a traditional developer portfolio into an interactive digital world. It combines modern web technologies, immersive 3D environments, and futuristic visuals to create a unique browsing experience.
 
-1. Create a new repository on GitHub (for example `portfolio`, or `ArjunSharma-55.github.io` for a root URL).
-2. Upload all files from this folder to the repository root (keep `index.html` at the top level).
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then **Save**.
-5. After a minute your site is live at `https://<username>.github.io/<repo>/`.
+## 🚀 Features
 
-Optional: update `og:image` in `index.html` to the full deployed URL so social previews work everywhere.
+- 🌍 Interactive 3D open-world environment
+- 🎮 Smooth navigation and exploration
+- 💻 Projects and skills showcase
+- 🎨 Modern futuristic UI design
+- ⚡ Smooth animations and transitions
+- 📱 Responsive design
+- 🌙 Premium dark theme
+- 🚀 Performance-focused experience
 
-## Content notes
+## 🛠️ Technologies Used
 
-- All content comes from the resume and the profile/project links supplied by the owner.
-- Backend skills are not listed because the resume does not mention any.
-- UI/UX Vault Pro is listed from the resume; no demo or repository link was supplied, so none is shown.
-- There is no contact form because there is no backend; the contact button opens the visitor's email app.
-- Features: loader, custom cursor (desktop), magnetic buttons, tilt cards, project dialogs, scroll reveals, interactive canvas background, mobile menu, keyboard focus styles, and `prefers-reduced-motion` support.
+- HTML5
+- CSS3
+- JavaScript
+- Three.js
 
-## Digital Universe (3D world)
+## 📂 Repository
 
-An optional explorable world of five floating islands (Profile, Projects, Skills, Achievements, Contact), opened from the "Explore my world" section.
+**GitHub:** https://github.com/ArjunSharma-55/portfolio
 
-- Files: `css/world.css` (every rule scoped to `.w3d` / `.w3d-launch`) and `js/world.js`. `js/script.js` only gained one line that shares your data with the world.
-- Three.js r128 is loaded from the cdnjs CDN **only when a visitor enters the world**, so the normal portfolio stays light. The world needs internet access and WebGL; without them a fallback message links back to the normal sections.
-- Controls: WASD/arrows, drag to look, wheel to zoom, Space to jump, F to fly, E or click to interact, 1-5 to teleport, R to reset the camera. Touch devices get a joystick, jump and fly buttons.
-- Settings: Low/Medium/High graphics (Low is the default on phones and reduced-motion), time of day (auto/day/night), fly mode, reset exploration.
-- Ambient sound is optional: add a file at `assets/audio/ambient.mp3` and the sound toggle becomes available. Without it the toggle stays disabled and says why.
-- Project Island shows the five projects that have both a live demo and a repository. UI/UX Vault Pro (resume only, no links) stays in the regular Projects section.
-- Coding Profiles on Achievement Island link to your real GitHub and LeetCode profiles. No statistics are embedded because none were supplied or verified.
-- The world overlay sits below your existing custom cursor, which is untouched.
-- Local testing: serve the folder with `python3 -m http.server` (opening `index.html` directly also works).
+## 👨‍💻 About Me
+
+I'm Arjun Sharma, a Btech IT student and aspiring software developer passionate about building creative, interactive, and innovative digital experiences.
+
+**Motto:** Less talk. More commits. Bigger visions.
+
+## 🔗 Connect With Me
+
+- GitHub: https://github.com/ArjunSharma-55/
+- LinkedIn: https://www.linkedin.com/in/arjun-sharma-4dd4955/
+- LeetCode: https://leetcode.com/u/arjunsharma-55/
+- Instagram: https://www.instagram.com/arjunxsh
+- X: https://www.x.com/ArjunSharma055
+
+---
+
+<p align="center">
+  <b>Code. Create. Innovate. Repeat. ⚡</b>
+</p>
+
+<p align="center">
+  ⭐ If you like this project, consider giving it a star!
+</p>
